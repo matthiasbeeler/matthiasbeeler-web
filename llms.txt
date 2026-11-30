@@ -1,0 +1,17 @@
+# Matthias Beeler
+
+> Software engineer from Goldau, Switzerland. CS student at EPFL, working student at SAP and co-founder of volont. Builds software that solves real problems for companies, clubs and nonprofits. This site is a single-page portfolio in German and English.
+
+## Site
+
+- [Portfolio](https://matthiasbeeler.ch/): About, selected work, career path and contact in one page. A language switch (DE/EN) is in the header.
+
+## Selected work
+
+- [volont](https://volont.ch): Volunteer management for Swiss nonprofits with GPS check-ins and QR certificates.
+- [nyv](https://nyv.ch): Web platforms, internal software and AI workflows.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/matthiasbeeler)
+- [GitHub](https://github.com/matthiasbeeler)

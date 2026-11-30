@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0d">
+<title>Matthias Beeler · Software Engineer, EPFL, SAP, volont</title>
+<meta name="description" content="Matthias Beeler is a computer science student at EPFL, working student at SAP and co-founder of volont. He builds software that solves real problems for companies, clubs and nonprofits in Switzerland.">
+<link rel="canonical" href="https://matthiasbeeler.ch/">
+<link rel="ard" href="/.well-known/ard.json">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<meta name="author" content="Matthias Beeler">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://matthiasbeeler.ch/">
+<meta property="og:site_name" content="Matthias Beeler">
+<meta property="og:image" content="https://matthiasbeeler.ch/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matthias Beeler, Software Engineer">
+<meta property="og:title" content="Matthias Beeler · Software Engineer">
+<meta property="og:description" content="CS student at EPFL, working student at SAP, co-founder of volont. Solving real problems with technology.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_CH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://matthiasbeeler.ch/og.png">
+<meta name="twitter:title" content="Matthias Beeler · Software Engineer">
+<meta name="twitter:description" content="CS student at EPFL, working student at SAP, co-founder of volont. Solving real problems with technology.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Matthias Beeler","url":"https://matthiasbeeler.ch/","jobTitle":"Software Engineer","description":"CS student at EPFL, working student at SAP and co-founder of volont.","address":{"@type":"PostalAddress","addressLocality":"Goldau","addressCountry":"CH"},"alumniOf":{"@type":"CollegeOrUniversity","name":"EPFL"},"worksFor":{"@type":"Organization","name":"SAP"},"knowsLanguage":["de","en","fr"],"sameAs":["https://www.linkedin.com/in/matthiasbeeler","https://github.com/matthiasbeeler","https://volont.ch","https://nyv.ch"]}</script>
+<style>
+@font-face{font-family:"Outfit";src:url(fonts/Outfit.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  --bg:#0b0b0d; --ink:#f4f4f5; --mute:#cbccd2; --dim:#a4a5ad; --card:rgba(22,22,25,.72); --line:rgba(255,255,255,.09);
+  --s1:8px;--s2:16px;--s3:24px;--s4:48px;--s5:96px;--s6:160px;
+  --font:"Outfit","SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI Variable Display","Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --pad:clamp(20px,3.4vw,48px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:transparent;color:var(--ink);font:300 clamp(16px,1.2vw,19px)/1.55 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:8px}
+#gl{-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 50%,transparent 82%);mask-image:linear-gradient(180deg,#000 0%,#000 50%,transparent 82%);will-change:opacity;transition:opacity .5s ease-out;position:fixed;inset:0;width:100%;height:100%;z-index:-2;display:block;background:radial-gradient(120% 90% at 70% 30%,#25262c,#0b0b0d)}
+.scrim{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(8,8,10,.82) 0%,rgba(8,8,10,.55) 50%,rgba(8,8,10,.12) 85%)}
+.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:10;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:var(--s3) var(--pad);transition:background .3s,backdrop-filter .3s}
+header::before{content:"";position:absolute;inset:0 0 -40px;background:linear-gradient(180deg,rgba(8,8,10,.7),transparent);z-index:-1;pointer-events:none}
+header.stuck{background:rgba(11,11,13,.55);backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%)}
+.logo{white-space:nowrap;font-size:1.5rem;font-weight:500;letter-spacing:-.01em}
+nav.links{display:flex;gap:clamp(20px,2.6vw,40px);color:var(--mute)}
+nav.links a{transition:color .2s}nav.links a:hover{color:var(--ink)}
+.right{display:flex;gap:var(--s3);align-items:center;justify-self:end;color:var(--mute)}
+.right .mail:hover{color:var(--ink)}
+.pill{white-space:nowrap;display:inline-flex;gap:12px;align-items:center;background:#f3f3f4;color:#0b0b0d;padding:16px 30px;border-radius:999px;font-weight:500;transition:transform .15s cubic-bezier(.2,.8,.2,1),gap .2s}
+.pill:hover{gap:18px}.pill:active{transform:scale(.97)}
+.pill svg{width:18px;height:18px}
+
+main{padding:0 var(--pad)}
+/* hero */
+.hero{display:flex;flex-direction:column;justify-content:flex-start;padding:clamp(112px,16svh,170px) 0 var(--s5);position:relative}
+.quote{position:static;margin-bottom:auto;max-width:34ch;color:#d4d5da;font-size:1.2rem;line-height:1.45}
+.quote small{display:block;margin-top:var(--s3);font-size:.95rem;letter-spacing:.04em;color:var(--dim)}
+h1{font-weight:400;font-size:clamp(3.4rem,min(15vw,21svh),15rem);line-height:.92;letter-spacing:-.055em;margin-left:-.04em}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.2em;margin-bottom:-.14em}
+h1 .ln span{display:inline-block;transform:translateY(105%);animation:up 1.1s cubic-bezier(.16,1,.3,1) forwards}
+h1 .ln:nth-child(2) span{animation-delay:.12s}
+@keyframes up{to{transform:none}}
+.sub{text-shadow:0 1px 14px rgba(0,0,0,.6);max-width:44ch;color:#d0d1d6;font-size:clamp(1.05rem,1.5vw,1.4rem);line-height:1.5;margin-top:var(--s3);opacity:0;animation:fade 1s .5s forwards}
+@keyframes fade{to{opacity:1}}
+.scrollcue{position:absolute;right:0;bottom:var(--s4);color:var(--dim);font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;writing-mode:vertical-rl}
+
+/* identity row */
+.me{display:flex;align-items:center;gap:var(--s2);margin-bottom:var(--s3);position:relative;z-index:1}
+.me img{flex:none;width:64px;height:64px;aspect-ratio:1/1;border-radius:50%;object-fit:cover;object-position:50% 20%;box-shadow:0 0 0 1px rgba(255,255,255,.18);}
+.me p{display:flex;flex-direction:column;line-height:1.3}
+.me b{font-weight:500;font-size:1.1rem}
+.me span{color:var(--mute);font-size:.95rem}
+h1,.sub,.quote,.scrollcue{position:relative;z-index:1}
+/* about */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.label{font-weight:400;display:flex;align-items:center;gap:12px;font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.label i{width:12px;height:18px;background:repeating-linear-gradient(90deg,var(--mute) 0 2px,transparent 2px 4px)}
+.about{padding:var(--s6) 0 var(--s4);display:grid;grid-template-columns:minmax(120px,20%) 1fr;gap:var(--s3)}
+.statement{font-size:clamp(2rem,4.6vw,4.4rem);line-height:1.08;letter-spacing:-.04em;font-weight:400}
+.statement .w{opacity:.16;transition:opacity .25s linear}
+.statement .w.on{opacity:1}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s3);padding:var(--s5) 0 var(--s6);align-items:start}
+.card{position:relative;height:clamp(300px,28vw,440px);border-radius:32px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.03));box-shadow:0 1px 0 rgba(255,255,255,.1) inset,0 24px 48px -24px rgba(0,0,0,.6);backdrop-filter:blur(4px) brightness(.8);-webkit-backdrop-filter:blur(4px) brightness(.8);padding:var(--s3);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;will-change:transform;transition:border-color .3s}
+.card:hover{border-color:rgba(255,255,255,.34)}
+.card:nth-child(1){margin-top:var(--s5)}.card:nth-child(2){margin-top:0}.card:nth-child(3){margin-top:var(--s4)}.card:nth-child(4){margin-top:var(--s3)}
+.card .top{display:flex;justify-content:space-between;gap:var(--s2);color:var(--ink);font-size:1.05rem;position:relative;z-index:1}
+.card .top b{font-weight:400;color:var(--mute)}
+.card .top span{color:var(--ink)}
+.card .bot{display:flex;justify-content:space-between;align-items:flex-end;position:relative;z-index:1}
+.num{font-size:clamp(2.6rem,4.4vw,4.4rem);letter-spacing:-.05em;line-height:1;font-weight:400}
+.card svg{width:22px;height:22px;color:var(--ink);opacity:.8;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.card:hover svg{transform:translate(4px,-4px)}
+.card.photo{background:#111}
+.card.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%;filter:grayscale(1) contrast(1.05) brightness(.7);transition:filter .5s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.card.photo:hover img{filter:grayscale(.2) brightness(.85);transform:scale(1.04)}
+.card.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),transparent 40%,rgba(0,0,0,.6))}
+
+/* work */
+.sec{padding:var(--s5) 0}
+.sec .label{margin-bottom:var(--s4)}
+.works{border-top:1px solid var(--line)}
+.work{display:grid;grid-template-columns:60px 1fr auto;align-items:baseline;gap:var(--s3);padding:clamp(20px,2.6vw,36px) 0;border-bottom:1px solid var(--line)}
+.work.rv.in{transition:opacity .5s cubic-bezier(.2,.8,.2,1),border-color .5s;transition-delay:0s}
+.work h3,.work .n,.work p{transition:transform .6s cubic-bezier(.16,1,.3,1),color .4s;will-change:transform}
+.works:hover .work.in{opacity:.35}.works .work.in:hover{opacity:1;border-color:rgba(255,255,255,.22)}
+.works .work:hover h3,.works .work:hover .n{transform:translateX(var(--s3))}.work .n{color:var(--dim)}
+.work h3{font-weight:400;font-size:clamp(2.2rem,7vw,6.4rem);line-height:1;letter-spacing:-.05em}
+a.work{grid-template-columns:60px 1fr auto 1.2em}
+a.work::after{content:"\2197";align-self:center;justify-self:end;font-size:clamp(1.6rem,3.4vw,3rem);color:var(--ink);opacity:.55;transition:transform .5s cubic-bezier(.16,1,.3,1),opacity .3s}
+a.work:hover::after{transform:translate(6px,-6px);opacity:1}
+.work p{color:var(--mute);max-width:30ch;text-align:right}
+/* gastro */
+.g-lead{font-size:clamp(1.5rem,3vw,2.6rem);line-height:1.2;letter-spacing:-.03em;font-weight:400;max-width:26em;margin-bottom:var(--s4)}
+.g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2)}
+.g-card{border:1px solid var(--line);border-radius:28px;padding:var(--s3);background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;flex-direction:column;gap:6px;min-height:170px}
+.g-card time{color:var(--dim);font-size:.9rem}
+.g-card h3{font-weight:400;font-size:1.5rem;letter-spacing:-.02em;line-height:1.15}
+.g-card p{color:var(--mute);margin-top:auto}
+.skills{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s4)}
+.skills span{padding:12px 22px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.03)}
+@media(max-width:900px){.g-grid{grid-template-columns:1fr}}
+/* path */
+.path{display:grid;grid-template-columns:minmax(120px,20%) 1fr;gap:var(--s3)}
+.row{display:grid;grid-template-columns:200px 1fr;gap:var(--s3);padding:var(--s3) 0;border-top:1px solid var(--line)}
+.row time{color:#b9bac1}
+.row h3{font-weight:400;font-size:1.5rem;letter-spacing:-.02em}
+.row p{color:#d6d7dc;max-width:60ch;margin-top:6px}
+/* contact */
+.contact{padding:var(--s6) 0 var(--s4);text-align:left}
+.contact a.big{display:inline-block;font-size:clamp(2rem,8.4vw,9rem);letter-spacing:-.055em;line-height:1;font-weight:400;transition:opacity .3s;border-bottom:2px solid var(--line);padding-bottom:.1em}
+.contact a.big:hover{opacity:.6}
+.contact a.mail{display:block;width:fit-content;margin-top:var(--s4);font-size:clamp(2.4rem,9vw,9rem);font-weight:500;letter-spacing:-.05em;line-height:.95;transition:opacity .3s,transform .6s cubic-bezier(.16,1,.3,1)}
+.contact a.mail:hover{opacity:.7;transform:translateX(var(--s2))}
+.contact .soc{display:flex;gap:var(--s4);margin-top:var(--s4);color:var(--mute)}
+.contact .soc a:hover{color:var(--ink)}
+footer button{all:unset;cursor:pointer;color:inherit;text-decoration:underline;text-underline-offset:3px}
+footer button:hover,footer button:focus-visible{color:var(--ink)}
+dialog#imp{margin:auto;inset:0;width:min(560px,calc(100vw - 32px));max-height:calc(100svh - 32px);overflow-y:auto;overscroll-behavior:contain;box-sizing:border-box;font-size:.95rem;background:#131316;color:var(--mute);border:1px solid var(--line);border-radius:20px;padding:var(--s4) var(--s3) var(--s3);line-height:1.6}
+@media(max-width:600px){dialog#imp{padding:var(--s3) 22px 20px}dialog#imp h2{font-size:1.4rem}}
+dialog#imp::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(6px)}
+dialog#imp h2{color:var(--ink);font-size:1.6rem;font-weight:500;margin:0 0 var(--s2)}
+dialog#imp h3{color:var(--ink);font-size:.95rem;font-weight:500;margin:var(--s3) 0 4px}
+dialog#imp p{margin:0}dialog#imp a{color:var(--ink)}
+dialog#imp .x{all:unset;cursor:pointer;margin-top:var(--s3);color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+footer{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap;padding:var(--s3) 0 var(--s4);color:var(--dim);font-size:.9rem}
+
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(255,255,255,.04);cursor:pointer;font:inherit;color:var(--mute)}
+.lang span{padding:6px 12px;border-radius:999px;font-size:.85rem;letter-spacing:.06em;transition:background .2s,color .2s}
+.lang span.on{background:var(--ink);color:#0b0b0d}
+.lang:hover span:not(.on){color:var(--ink)}
+.fab{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:20;box-shadow:0 12px 40px -8px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.15);transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .3s,gap .2s}
+.fab.hide{opacity:0;pointer-events:none;transform:translateX(-50%) translateY(24px)}
+.fab:active{transform:translateX(-50%) scale(.97)}
+body.lx [data-de]{transition:opacity .22s ease,filter .22s ease!important}
+body.lx-out [data-de]{opacity:0!important;filter:blur(8px)}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+  header{grid-template-columns:1fr auto}nav.links,.right .mail{display:none}
+  .portrait{position:relative;right:auto;top:auto;height:auto;width:100%;max-width:420px;margin:var(--s3) 0 var(--s4)}
+  .quote{position:static;margin-bottom:var(--s4)}
+  .hero{padding:104px 0 var(--s4)}
+  h1{font-size:clamp(3rem,21vw,6.5rem)}
+  .sub{font-size:1.05rem;max-width:30ch}
+  .me span{font-size:.85rem}
+  header{padding:var(--s2) var(--pad)}
+  .logo{font-size:1.2rem}
+  .statement{font-size:clamp(1.7rem,7.2vw,2.4rem)}
+  .contact a.big{font-size:clamp(2.6rem,15vw,5rem)}
+  .contact a.mail{font-size:16.5vw}
+  .contact .soc{flex-direction:column;gap:var(--s2)}
+  .sec,.about,.cards{padding-top:var(--s4)}
+  .about,.path{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr}.card{height:260px}
+  .card .top{flex-direction:column;gap:6px}.card .top b{font-size:.9rem}
+  .card:nth-child(n){margin-top:0}.card:nth-child(even){margin-top:var(--s4)}
+  .work,a.work{grid-template-columns:1fr}.work p{text-align:left}a.work{position:relative;padding-right:2.4rem}a.work::after{position:absolute;right:0;top:clamp(20px,2.6vw,36px)}.work .n{display:none}
+  .row{grid-template-columns:1fr;gap:4px}.scrollcue{display:none}
+  .pill{padding:12px 18px;gap:8px}
+  .lang span{padding:5px 9px;font-size:.8rem}
+  .right{gap:var(--s1)}
+}
+@media(prefers-reduced-motion:reduce){h1 .ln span{animation:none;transform:none}.sub{animation:none;opacity:1}.rv{opacity:1;transform:none;transition:none}.statement .w{opacity:1}}
+</style>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas><div class="scrim"></div><div class="grain"></div>
+
+<header id="hd">
+  <a class="logo" href="#top">Matthias Beeler</a>
+  <nav class="links"><a href="#about"><span data-de="Über mich">About</span></a><a href="#work"><span data-de="Projekte">Work</span></a><a href="#path"><span data-de="Werdegang">Path</span></a><a href="#contact"><span data-de="Kontakt">Contact</span></a></nav>
+  <div class="right"><button class="lang" id="lang" type="button" aria-label="Switch language"><span data-l="de">DE</span><span data-l="en">EN</span></button>
+    </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="me"><img src="data:image/webp;base64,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" alt="Portrait of Matthias Beeler" width="64" height="64"><p><b>Matthias Beeler</b><span data-de="CS an der EPFL · Werkstudent bei SAP · Goldau, Schweiz">CS at EPFL · Working student at SAP · Goldau, Switzerland</span></p></div>
+    <h1><span class="ln"><span data-de="Erkennen.">Spot it.</span></span> <span class="ln"><span data-de="Lösen.">Solve it.</span></span></h1>
+    <p class="sub" data-de="CS-Student an der EPFL, Werkstudent bei SAP und Mitgründer von volont. Ich löse echte Probleme mit Informatik.">CS student at EPFL, working student at SAP and co-founder of volont. Solving real problems with technology.</p>
+    
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="label"><i></i><span data-de="Über mich">About</span></h2>
+    <p class="statement" id="statement" data-de="Für mich ist Informatik ein Werkzeug, um Probleme zu lösen. Tagsüber packe ich mit KI-Prototypen auf SAP BTP Probleme in Lieferkette und Kundenservice an, nachts baue ich Plattformen, die Non-Profits in der ganzen Schweiz Verwaltungsarbeit abnehmen.">To me, technology is a tool for solving problems. By day I tackle supply-chain and customer-service problems with AI prototypes on SAP BTP, by night I build platforms that take admin work off nonprofits across Switzerland.</p>
+  </section>
+
+  <section class="cards" aria-label="Numbers">
+    <article class="card rv"><div class="top"><b>I.</b><span data-de="Erste Zeile Code mit">First line of code at</span></div><div class="bot"><span class="num">12</span></div></article>
+    <article class="card rv" style="--d:.1s"><div class="top"><b>II.</b><span data-de="Projekte gegründet">Ventures built</span></div><div class="bot"><span class="num">4</span></div></article>
+    <article class="card rv" style="--d:.2s"><div class="top"><b>III.</b><span data-de="SAP Innovation Award">SAP Innovation Award</span></div><div class="bot"><span class="num">2024</span></div></article>
+    <article class="card rv" style="--d:.3s"><div class="top"><b>IV.</b><span data-de="Jahre IT bei Essen für Alle">Years of IT at Essen für Alle</span></div><div class="bot"><span class="num">6+</span></div></article>
+  </section>
+
+  <section class="sec" id="work">
+    <h2 class="label"><i></i><span data-de="Ausgewählte Projekte">Selected work</span></h2>
+    <div class="works">
+      <a class="work" href="https://volont.ch"><span class="n">01</span><h3>volont</h3><p data-de="Vereine verlieren sich in Excel-Listen. volont automatisiert Einsätze, GPS-Check-ins und QR-Zertifikate.">Nonprofits drown in spreadsheets. volont automates shifts, GPS check-ins and QR certificates.</p></a>
+      <a class="work" href="https://nyv.ch"><span class="n">02</span><h3>nyv</h3><p data-de="Manuelle Abläufe ersetzt durch Web-Plattformen, interne Software und KI-Workflows.">Manual processes replaced by web platforms, internal software and AI workflows.</p></a>
+      <div class="work"><span class="n">03</span><h3 data-de="Zahlungs- und Marktplatz-App">Payments and marketplace app</h3><p data-de="Eine App für Zahlungen, Marktplatz, Chat und Fahrten. Komplett für einen Kunden gebaut.">One app for payments, marketplace, chat and rides. Built end-to-end for a client.</p></div>
+      <div class="work"><span class="n">04</span><h3 data-de="Trainingsplan-App">Workout plan app</h3><p data-de="Tägliche Trainingspläne als mobile Web-App mit Backoffice. Für einen Kunden gebaut.">Daily workout plans in a mobile web app with a back office. Built for a client.</p></div>
+      <div class="work"><span class="n">05</span><h3>Essen für Alle</h3><p data-de="Lange Schlangen und Zettelwirtschaft ersetzt durch Eintritts-, Karten- und Schichtplanung für mehrere Abgabestellen.">Queues and paperwork replaced by entry, card and shift planning across distribution sites.</p></div>
+      <div class="work"><span class="n">06</span><h3>flatlink</h3><p data-de="Die WG-Suche ist mühsam. Swipe-basiertes Matching für die Schweiz, allein gebaut.">Finding a flatshare is painful. Swipe-based matching for Switzerland, built solo.</p></div>
+      <div class="work"><span class="n">07</span><h3>uqu.ch</h3><p data-de="Jugendliche und Leute mit Minijobs finden selten zusammen. uqu.ch vermittelt Kurzzeitjobs in der Schweiz.">Teens and people with small jobs rarely find each other. uqu.ch matches short-term jobs across Switzerland.</p></div>
+      <div class="work"><span class="n">08</span><h3>Amt für Migration Schwyz</h3><p data-de="Registrierungsplattform für zwei Anlässe, um das Amt bei Datenerfassung von über 100 ukrainischen Geflüchteten zu unterstützen.">Registration platform for two events, helping the canton handle over 100 Ukrainian refugees.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="gastro">
+    <h2 class="label"><i></i><span data-de="Hinter der Theke">Behind the counter</span></h2>
+    <p class="g-lead rv" data-de="Neben Schule und Code habe ich über die Jahre in Teilzeit in Hotels, Restaurants und an einem Waffelstand gearbeitet. Ein volles Haus am Samstagabend lehrt Dinge, die kein Coding-Sprint kann: Menschen lesen, angespannte Situationen bewerten, einen kühlen Kopf behalten und das Team in Bewegung halten, wenn es stressig wird.">Alongside my studies and code, I worked part-time in hotels, restaurants and at a waffle stand over the years. A full room on a Saturday night teaches things a sprint never does: read people, calm a tense situation, keep your cool and keep the team moving when it gets loud.</p>
+    <div class="g-grid">
+      <div class="g-card rv"><time data-de="Okt 2022 — Mai 2025">Oct 2022 — May 2025</time><h3>Seehotel Waldstätterhof</h3><p data-de="Service in Restauration und Events, Brunnen">Restaurant &amp; events service, Brunnen</p></div>
+      <div class="g-card rv" style="--d:.08s"><time data-de="Jun 2023 — Mai 2025">Jun 2023 — May 2025</time><h3>Quai 2</h3><p data-de="Service in Restauration und Events, Brunnen">Restaurant &amp; events service, Brunnen</p></div>
+      <div class="g-card rv" style="--d:.16s"><time data-de="Feb 2024 — Jul 2025">Feb 2024 — Jul 2025</time><h3>Waffelecke</h3><p data-de="Verkauf und Zubereitung, Brunnen">Sale and preparation, Brunnen</p></div>
+    </div>
+  </section>
+
+  <section class="sec path" id="path">
+    <h2 class="label"><i></i><span data-de="Werdegang">Path</span></h2>
+    <div>
+      <div class="row"><time data-de="2025 — heute">2025 — now</time><div><h3>SAP · Development &amp; Technology Services</h3><p data-de="KI-PoCs und MVPs auf SAP BTP: Chatbots, Swiss-E-ID-Demo, agentische Supply-Chain-Workflows, Document AI. Ein Kundenteam zum 1. Platz an einem SAP AI &amp; BTP Hackathon gecoacht.">AI PoCs and MVPs on SAP BTP: chatbots, Swiss E-ID demo, agentic supply-chain workflows, document AI. Coached a customer team to 1st place at an SAP AI &amp; BTP Hackathon.</p></div></div>
+      <div class="row"><time>2026 — 2029</time><div><h3 data-de="EPFL · BSc Informatik">EPFL · BSc Computer Science</h3></div></div>
+      <div class="row"><time data-de="2025 — heute">2025 — now</time><div><h3 data-de="volont · Mitgründer">volont · Co-founder</h3></div></div>
+      <div class="row"><time>2024 — 2025</time><div><h3 data-de="flatlink · Gründer">flatlink · Founder</h3></div></div>
+      <div class="row"><time>2023 — 2024</time><div><h3 data-de="Freelance-Entwickler">Freelance developer</h3><p data-de="Mobile Apps, APIs und Admin-Tools für Kunden, von einer Zahlungsplattform bis zu einer Trainingsplan-App.">Mobile apps, APIs and admin tools for clients, from a payments platform to a workout plan app.</p></div></div>
+      <div class="row"><time>May 2022</time><div><h3 data-de="Amt für Migration Schwyz · Freelance-Programmierer">Amt für Migration Schwyz · Freelance programmer</h3><p data-de="Registrierungsplattform für zwei Anlässe, mit der das Amt die nötigen Daten von über 100 ukrainischen Geflüchteten erfasste.">Registration platform for two events, used to collect the data needed to handle over 100 Ukrainian refugees.</p></div></div>
+      <div class="row"><time>2020 — 2022</time><div><h3 data-de="uqu.ch · Mitgründer">uqu.ch · Co-founder</h3></div></div>
+      <div class="row"><time>2024 — 2026</time><div><h3 data-de="Auszeichnungen">Awards</h3><p data-de="SAP Innovation Award 2024 · SAP Excellence in Volunteer Leadership 2026">SAP Innovation Award Winner 2024 · SAP Excellence in Volunteer Leadership 2026</p></div></div>
+      <div class="row"><time data-de="Sprachen">Languages</time><div><h3 data-de="Deutsch, Englisch, Französisch">German, English, French</h3><p data-de="Muttersprache · Verhandlungssicher · Grundkenntnisse">Native · Full professional · Limited working</p></div></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="label" style="margin-bottom:var(--s4)"><i></i><span data-de="Kontakt">Contact</span></h2>
+    <a class="big" data-de="Lass uns reden." href="https://www.linkedin.com/in/matthiasbeeler">Let’s talk.</a>
+    <a class="mail" data-m href="#contact">m [at] beeler [dot] cc</a>
+    <div class="soc"><a href="https://www.linkedin.com/in/matthiasbeeler">LinkedIn</a><a href="https://github.com/matthiasbeeler">GitHub</a></div>
+  </section>
+  <footer><span>© 2026 Matthias Beeler</span><span data-de="Goldau, Schweiz">Goldau, Switzerland</span><button type="button" id="impbtn" data-de="Impressum">Legal notice</button></footer>
+</main>
+
+<dialog id="imp" aria-labelledby="imph">
+  <h2 id="imph" data-de="Impressum">Legal notice</h2>
+  <h3 data-de="Verantwortlich">Responsible</h3>
+  <p>Matthias Beeler<br>Sunnmatt 32<br>6410 Goldau<br><span data-de="Schweiz">Switzerland</span></p>
+  <h3 data-de="Kontakt">Contact</h3>
+  <p><a data-m href="#contact">m [at] beeler [dot] cc</a><br><a href="https://www.linkedin.com/in/matthiasbeeler" rel="noopener">LinkedIn</a></p>
+  <h3 data-de="Haftung für Inhalte">Liability for content</h3>
+  <p data-de="Die Inhalte dieser Website wurden mit grösster Sorgfalt erstellt. Für Richtigkeit, Vollständigkeit und Aktualität wird jedoch keine Gewähr übernommen.">This website was prepared with great care. No guarantee is given for the accuracy, completeness or timeliness of its content.</p>
+  <h3 data-de="Haftung für Links">Liability for links</h3>
+  <p data-de="Für Inhalte externer Seiten, auf die verlinkt wird, sind ausschliesslich deren Betreiber verantwortlich.">The operators of linked external sites are solely responsible for their content.</p>
+  <h3 data-de="Datenschutz">Privacy</h3>
+  <p data-de="Diese Website setzt keine Cookies, bindet keine externen Schriften oder Tracker ein und erhebt keine personenbezogenen Daten. Die gewählte Sprache wird nur lokal in Ihrem Browser gespeichert.">This website sets no cookies, loads no external fonts or trackers and collects no personal data. Your language choice is stored locally in your browser only.</p>
+  <button type="button" class="x" id="impx" data-de="Schliessen">Close</button>
+</dialog>
+
+<a class="pill fab" id="fab" href="#contact"><span data-de="Kontakt">Get in touch</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+
+<script>
+(()=>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fine=matchMedia('(pointer:fine)').matches;
+
+/* ---------- shader background: silky light ribbon ---------- */
+const cv=document.getElementById('gl');
+const gl=cv.getContext('webgl',{antialias:false,alpha:false});
+let mx=.5,my=.5,smx=.5,smy=.5,sy=0,ssy=0;
+if(gl){
+  const vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  const fs=`precision highp float;
+  uniform vec2 R;uniform float T;uniform vec2 M;uniform float S;
+  float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+  float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+    return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+  float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p=p*2.02+vec2(1.7,9.2);a*=.5;}return v;}
+  void main(){
+    vec2 uv=gl_FragCoord.xy/R;float asp=R.x/R.y;
+    vec2 p=(uv-.5)*vec2(asp,1.);
+    p.y+=.4*sin(S*.0011);p.x+=.28*sin(S*.0008+1.);
+    vec2 q=vec2(fbm(p*1.1+vec2(T*.06,T*.3+S*.0014)),fbm(p*1.1+vec2(5.2,1.3)-vec2(T*.22+S*.0009,T*.04)));
+    vec2 w=p+(q-.5)*1.0+(M-.5)*vec2(.8,-.8);
+    /* diagonal ribbon: distance to a curved line */
+    float d=w.x*.75+w.y*.62-.05+.26*sin(w.y*2.4+T*.5)+.1*sin(w.x*3.1-T*.4)+.14*fbm(w*2.+T*.14);
+    float band=exp(-d*d*3.6);
+    float core=exp(-d*d*38.);
+    float shade=.10+.07*fbm(p*2.+q*2.);
+    float al=w.x*.62-w.y*.75;
+    float silk=.5+.5*sin(d*64.+al*5.+T*.55);
+    float pulse=.5+.5*sin(al*3.2-T*.8);
+    vec2 oc=vec2(.45*cos(T*.32),.3*sin(T*.41+1.));
+    float orb=exp(-dot(w-oc,w-oc)*4.5);
+    float sweep=smoothstep(.45,1.,sin(al*2.4-T*1.1))*band;
+     float v=shade+orb*.16+band*.26+core*(.08+.08*pulse)+sweep*.18;
+    /* dark pocket on the left like depth */
+    v*=.55+.75*smoothstep(-.9,.5,w.x+.3*w.y);
+    float vig=smoothstep(1.9,.5,length(p*vec2(.8,.55)));
+    v*=.7+.3*vig;
+    /* halftone dot-matrix: light is made of dots, bigger where brighter */
+    vec2 g=mat2(.94,-.34,.34,.94)*(gl_FragCoord.xy/R.y)*88.;
+    float dd=length(fract(g)-.5);
+    float rad=clamp(v*2.5,0.,.47);
+    float dots=1.-smoothstep(rad-.1,rad+.1,dd);
+    v=v*mix(.88,.7+.46*dots,smoothstep(.1,.9,uv.x)*.85+.15);
+    v*=mix(1.,.85,smoothstep(250.,900.,S));
+    vec3 col=vec3(v)*vec3(.97,.98,1.03);
+    col+=(h(gl_FragCoord.xy+T)-.5)*.012;
+    gl_FragColor=vec4(col,1.);
+  }`;
+  const mk=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o};
+  const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,vs));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);
+  if(gl.getProgramParameter(pr,gl.LINK_STATUS)){
+    gl.useProgram(pr);
+    const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+    const loc=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+    const uR=gl.getUniformLocation(pr,'R'),uT=gl.getUniformLocation(pr,'T'),uM=gl.getUniformLocation(pr,'M'),uS=gl.getUniformLocation(pr,'S');
+    const scale=Math.min(devicePixelRatio||1,1.25)*.6; // render lower-res: it's blurry by design
+    const size=()=>{cv.width=Math.ceil(innerWidth*scale);cv.height=Math.ceil(innerHeight*scale);gl.viewport(0,0,cv.width,cv.height)};
+    size();addEventListener('resize',size);
+    let t0=performance.now();
+    const frame=now=>{
+      smx+=(mx-smx)*.04;smy+=(my-smy)*.04;ssy+=(sy-ssy)*.08;
+      gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,rm?8:(now-t0)/1000*1.8+8);
+      gl.uniform2f(uM,smx,smy);gl.uniform1f(uS,ssy);
+      gl.drawArrays(gl.TRIANGLES,0,3);
+      if(!rm)requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  }
+}
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth;my=e.clientY/innerHeight},{passive:true});
+
+/* ---------- scroll: header, word reveal, reveals ---------- */
+const hd=document.getElementById('hd');
+const st=document.getElementById('statement');
+const stEN=st.textContent.trim();let ws=[];
+const setStatement=txt=>{st.innerHTML=`<span class="sr">${txt}</span><span aria-hidden="true">${txt.split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ')}</span>`;ws=[...st.querySelectorAll('.w')]};
+setStatement(stEN);
+const upd=()=>{
+  sy=scrollY;hd.classList.toggle('stuck',scrollY>40);
+  {const ct=document.getElementById('contact'),t=ct.getBoundingClientRect().top,x=Math.min(1,Math.max(0,(innerHeight*1.1-t)/(innerHeight*1.1))),f=x*x*(3-2*x);let pp=0;for(const id of ['about','work','path']){const pr=document.getElementById(id).getBoundingClientRect(),ov=Math.max(0,Math.min(pr.bottom,innerHeight)-Math.max(pr.top,0))/innerHeight,pw=Math.min(1,ov/.6);pp=Math.max(pp,pw*pw*(3-2*pw));}cv.style.opacity=(1-f)*(1-.75*pp);}
+  {const k=Math.min(1,scrollY/700);document.querySelector('.scrim').style.opacity=1-.7*k;}
+  const r=st.getBoundingClientRect(),vh=innerHeight;
+  const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));
+  const k=p*ws.length*1.15;
+  ws.forEach((el,i)=>el.classList.toggle('on',rm||i<k));
+};
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+
+const fab=document.getElementById('fab');
+new IntersectionObserver(es=>es.forEach(e=>fab.classList.toggle('hide',e.isIntersecting)),{threshold:.35}).observe(document.getElementById('contact'));
+
+/* ---------- language ---------- */
+const html=document.documentElement,btn=document.getElementById('lang'),md=document.querySelector('meta[name=description]'),h1=document.querySelector('h1');
+const MD={en:md.content,de:'Matthias Beeler: CS-Student an der EPFL, Werkstudent bei SAP, Mitgründer von volont.'};
+const ST={en:stEN,de:st.dataset.de};
+const apply=l=>{
+  html.lang=l;
+  document.querySelectorAll('[data-de]').forEach(el=>{if(el===st)return;if(el.dataset.en===undefined)el.dataset.en=el.textContent;el.textContent=l==='de'?el.dataset.de:el.dataset.en});
+  setStatement(ST[l]);upd();md.content=MD[l];
+  btn.querySelectorAll('[data-l]').forEach(s=>s.classList.toggle('on',s.dataset.l===l));
+  btn.setAttribute('aria-label',l==='de'?'Sprache wechseln (aktuell Deutsch)':'Switch language (currently English)');
+  try{localStorage.setItem('lang',l)}catch(e){}
+};
+let cur=null;try{cur=localStorage.getItem('lang')}catch(e){}
+if(cur!=='de'&&cur!=='en')cur=(navigator.language||'en').toLowerCase().startsWith('de')?'de':'en';
+let swapT=0;
+btn.addEventListener('click',()=>{
+  cur=cur==='de'?'en':'de';
+  if(rm){apply(cur);return}
+  const b=document.body;clearTimeout(swapT);
+  b.classList.add('lx','lx-out');
+  btn.querySelectorAll('[data-l]').forEach(s=>s.classList.toggle('on',s.dataset.l===cur));
+  setTimeout(()=>{apply(cur);requestAnimationFrame(()=>b.classList.remove('lx-out'))},220);
+  swapT=setTimeout(()=>b.classList.remove('lx'),700);
+});
+apply(cur);
+
+
+document.querySelectorAll('.work,.row').forEach((el,i)=>{el.classList.add('rv');el.style.setProperty('--d',(i%3)*.06+'s')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* ---------- magnetic tilt on cards ---------- */
+if(fine&&!rm){
+  document.querySelectorAll('.card').forEach(c=>{
+    let rx=0,ry=0,tx=0,ty=0,raf=0;
+    const loop=()=>{rx+=(tx-rx)*.12;ry+=(ty-ry)*.12;
+      c.style.transform=`perspective(1000px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+      raf=(Math.abs(tx-rx)+Math.abs(ty-ry)>.01||tx||ty)?requestAnimationFrame(loop):0};
+    c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();
+      ry=ry;tx=-((e.clientY-r.top)/r.height-.5)*8;ty=((e.clientX-r.left)/r.width-.5)*8;if(!raf)raf=requestAnimationFrame(loop)});
+    c.addEventListener('pointerleave',()=>{tx=ty=0;if(!raf)raf=requestAnimationFrame(loop)});
+  });
+}
+})();
+(function(){var d=document.getElementById('imp');if(!d||!d.showModal)return;
+document.querySelectorAll('a[data-m]').forEach(a=>{const e=['m','beeler.cc'].join('\u0040');a.href='mailto:'+e;a.textContent=e});
+document.getElementById('impbtn').addEventListener('click',function(){d.showModal()});
+document.getElementById('impx').addEventListener('click',function(){d.close()});
+d.addEventListener('click',function(e){if(e.target===d)d.close()});})();
+</script>
+</body>
+</html>

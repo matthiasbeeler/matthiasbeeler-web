@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:matthiasbeeler.ch:site-summary:llms",
+      "displayName": "Site summary for LLMs",
+      "type": "text/plain",
+      "description": "Plain-language summary of this portfolio site and links to selected work.",
+      "url": "https://matthiasbeeler.ch/llms.txt"
+    }
+  ]
+}
